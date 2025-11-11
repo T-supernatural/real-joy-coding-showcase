@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Real Joy Quiz App</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <h1>Real Joy Quiz App</h1>
+        <p>Choose a subject and test your knowledge!</p>
+    </header>
+
+    <main>
+        <div class="subjects">
+            <button class="subject-btn" onclick="startQuiz('Math')">Mathematics</button>
+            <button class="subject-btn" onclick="startQuiz('English')">English</button>
+            <button class="subject-btn" onclick="startQuiz('Science')">Science</button>
+            <button class="subject-btn" onclick="startQuiz('ICT')">ICT</button>
+            <button class="subject-btn" onclick="startQuiz('General Knowledge')">General Knowledge</button>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Real Joy School</p>
+    </footer>
+
+    <script>
+        function startQuiz(subject) {
+            // Save chosen subject to localStorage and go to quiz page
+            localStorage.setItem('subject', subject);
+            window.location.href = "quiz.html";
+        }
+    </script>
+</body>
+</html>

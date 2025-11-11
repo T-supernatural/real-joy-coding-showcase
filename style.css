@@ -1,0 +1,151 @@
+/* ==== GENERAL RESET ==== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* ==== BODY STYLING ==== */
+body {
+  background: linear-gradient(135deg, #56ccf2, #2f80ed);
+  color: #fff;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+/* ==== HEADER ==== */
+header h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+header p {
+  font-size: 1.1rem;
+  margin-bottom: 30px;
+  opacity: 0.9;
+}
+
+/* ==== SUBJECT BUTTONS ==== */
+.subjects {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.subject-btn {
+  background-color: #fff;
+  color: #2f80ed;
+  border: none;
+  padding: 12px 20px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  border-radius: 10px;
+  width: 250px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.subject-btn:hover {
+  background-color: #2f80ed;
+  color: #fff;
+  transform: scale(1.05);
+}
+
+/* ==== FOOTER ==== */
+footer {
+  position: absolute;
+  bottom: 15px;
+  text-align: center;
+  width: 100%;
+  font-size: 0.9rem;
+  opacity: 0.8;
+}
+
+
+
+/* ==== QUIZ PAGE ==== */
+.quiz-body {
+  background: linear-gradient(135deg, #43cea2, #185a9d);
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  text-align: center;
+}
+
+.quiz-container {
+  background-color: rgba(255, 255, 255, 0.1);
+  border-radius: 15px;
+  padding: 30px;
+  width: 90%;
+  max-width: 500px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+#subjectTitle {
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+}
+
+#questionText {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+}
+
+.options {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.option-btn {
+  background-color: #fff;
+  color: #185a9d;
+  border: none;
+  padding: 12px;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.option-btn:hover {
+  background-color: #185a9d;
+  color: #fff;
+  transform: scale(1.03);
+}
+
+.quiz-controls {
+  margin-top: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#nextBtn {
+  background-color: #fff;
+  color: #185a9d;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+#nextBtn:hover {
+  background-color: #185a9d;
+  color: #fff;
+}
+
+#scoreDisplay {
+  font-size: 1rem;
+  font-weight: 600;
+}

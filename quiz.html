@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz - Real Joy Quiz App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="quiz-body">
+  <div class="quiz-container">
+    <h2 id="subjectTitle">Subject: </h2>
+    
+    <div id="questionContainer">
+      <h3 id="questionText">Loading question...</h3>
+      <div class="options">
+        <button class="option-btn" onclick="selectOption(0)">Option 1</button>
+        <button class="option-btn" onclick="selectOption(1)">Option 2</button>
+        <button class="option-btn" onclick="selectOption(2)">Option 3</button>
+        <button class="option-btn" onclick="selectOption(3)">Option 4</button>
+      </div>
+    </div>
+
+    <div class="quiz-controls">
+      <button id="nextBtn" onclick="nextQuestion()">Next</button>
+      <p id="scoreDisplay">Score: 0</p>
+    </div>
+  </div>
+
+  <script src="quiz.js"></script>
+</body>
+</html>
